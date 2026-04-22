@@ -23,14 +23,14 @@ POST http://localhost:3000/api/superheroes/crear
 Content-Type: application/json
 
 {
-    "nombreSuperheroe": "Agente-Venom",
-    "nombreReal": "Eddie Brook",
-    "edad": 30,
+    "nombreSuperheroe": "Ant-Man",
+    "nombreReal": "Scott Lang",
+    "edad": 35,
     "planetaOrigen": "Tierra",
-    "debilidad": "Altas frecuencias de sonido",
-    "poderes": ["Agilidad", "Fuerza sobrehumana"],
-    "aliados": "Spiderman",
-    "enemigos": "Antivenom",
+    "debilidad": "Lentitud en su forma gigante",
+    "poderes": ["Cambio de tamaño"],
+    "aliados": "Wasp",
+    "enemigos": "Yellowjacket",
     "creador": "Jorge"    
 }
 
@@ -47,4 +47,4 @@ Content-Type: application/json
 DELETE http://localhost:3000/api/superheroes/borrarsuperheroeporid/69d6d7a4e7f4d4f2a84c7d50
 
 ###
-DELETE http://localhost:3000/api/superheroes/borrarsuperheroepornombre/Agente-Venom
+DELETE http://localhost:3000/api/superheroes/borrarsuperheroepornombre/Ant-Man

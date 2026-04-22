@@ -1,4 +1,7 @@
 import { crearSuperheroeController, obtenerMayoresDe30Cotroller, obtenerPorIdController, obtenerSuperHeroesController, obtenerPorAtributoController, actualizarSuperheroePorIDController, borrarSuperheroePorIDController, borrarSuperheroePorNombreController } from "../controllers/superheroesController.mjs";
+import validaciones from "../validator/validation.mjs";
+import errorDeValidacion from "../validator/validationErrors.mjs";
+
 
 import express from "express";
 
@@ -18,7 +21,7 @@ router.get('/superheroes/:id', obtenerPorIdController);
 
 router.get('/superheroes', obtenerSuperHeroesController);
 
-router.post('/superheroes/crear', crearSuperheroeController);
+router.post('/superheroes/crear', ...validaciones(), errorDeValidacion, crearSuperheroeController);
 
 router.put('/superheroes/actualizarPorId/:id', actualizarSuperheroePorIDController);
 

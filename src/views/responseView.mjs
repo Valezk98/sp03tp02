@@ -8,7 +8,7 @@ export function renderizarSuperheroes(superheroes){
         "Planeta de Origen": superheroes.planetaOrigen,
         Poderes: superheroes.poderes,
         Aliados: superheroes.aliados,
-        Enemigo: superheroes.enemigos
+        Enemigo: superheroes.enemigoscle
     }
 }
 
